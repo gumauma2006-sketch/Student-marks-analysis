@@ -6,28 +6,34 @@ This project focuses on analyzing student marks using spreadsheet tools. The dat
 
 # Tools Used
 
-- Spreadsheet
-- Formulas
+- Google Sheets / Spreadsheet
+- Spreadsheet Formulas (MAX, SUM)
 - Data Sorting
+- Data Organization
 
 # Analysis Performed
 
 - Identified the student with the highest marks.
 - Identified the student with the lowest marks.
 - Calculated total marks.
-- Practised the MAX formula.
+- Used the MAX formula to find the highest marks.
+- Practised spreadsheet formulas for data analysis.
 
 # What I Learned
 
-- Organizing data in spreadsheets.
-- Sorting student records.
-- Using formulas to analyze data.
+- Learned how to organize and manage data in spreadsheets.
+- Practised sorting and arranging student records.
+- Learned to use spreadsheet formulas for basic data analysis.
+- Improved my understanding of data handling and analysis.
 
 # Project File
 
-- student marks.pdf
+- student marks.pdf – PDF document containing the student marks analysis.
 
 # Author
 
-G.Umadevi
-B.Tech – Computer Science Engineering
+Author: G. Umadevi
+
+Education: B.Tech – Computer Science Engineering
+
+Area of Interest: Data Analytics
