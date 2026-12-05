@@ -1,33 +1,33 @@
-Student Marks Analysis 📊
+# Student Marks Analysis 📊
 
-Project Overview
+# Project Overview
 
 This is my first Data Analytics project. I used spreadsheet tools to organize and analyze student marks.
 
-Tools Used
+# Tools Used
 
 - Spreadsheet
 - Formulas
 - Data Sorting
 
-Analysis Performed
+# Analysis Performed
 
 - Identified the student with the highest marks.
 - Identified the student with the lowest marks.
 - Calculated total marks.
 - Practised the MAX formula.
 
-What I Learned
+# What I Learned
 
 - Organizing data in spreadsheets.
 - Sorting student records.
 - Using formulas to analyze data.
 
-Project File
+# Project File
 
 - student marks.pdf
 
-Author
+# Author
 
-Uma
+G.Umadevi
 B.Tech – Computer Science Engineering
