@@ -2,7 +2,7 @@
 
 # Project Overview
 
-This is my first Data Analytics project. I used spreadsheet tools to organize and analyze student marks.
+This project focuses on analyzing student marks using spreadsheet tools. The data was organized, cleaned, and analyzed using spreadsheet formulas to identify the highest marks, lowest marks, and overall student performance.
 
 # Tools Used
 
